@@ -1,0 +1,86 @@
+Comments checking begin......
+
+(1) Start to check the comments of file 'Student.java':
+
+Total Comments for Student.java: 4
+Place_holder comments:
+Lines 3: /*Your code here*/
+Chinese characters are not found in 'Student.java'.
+The number of valid comments in 'Student.java' is: 3.
+
+
+(2) Start to check the comments of file 'Node.java':
+
+Total Comments for Node.java: 1
+Chinese characters are not found in 'Node.java'.
+The number of valid comments in 'Node.java' is: 1.
+
+
+(3) Start to check the comments of file 'BST.java':
+
+Total Comments for BST.java: 16
+Single-line commented code:
+Line 24: //if (x < root.getKey()) 
+The number of valid comments in 'BST.java' is: 15.
+
+
+(4) Start to check the comments of file 'AVLTree.java':
+
+Total Comments for AVLTree.java: 12
+Chinese characters are not found in 'AVLTree.java'.
+The number of valid comments in 'AVLTree.java' is: 12.
+
+
+(5) Start to check the comments of file 'SMS.java':
+
+Total Comments for SMS.java: 7
+Chinese characters are not found in 'SMS.java'.
+The number of valid comments in 'SMS.java' is: 7.
+
+
+[Comment Summary] You've got 5|5 totally
+
+
+CodeStyle checking begin......
+
+(1) For Student.java,
+No indentation errors are found.
+
+(2) For Node.java,
+[WARNING]The required method(s) is(are) not implemented or finshed as required, and the body of the method is almost empty!
+
+(3) For BST.java,
+[WARNING]Some required method(s) is(are) not defined as required.
+
+(4) For AVLTree.java,
+[WARNING]The required method(s) is(are) not implemented or finshed as required, and the body of the method is almost empty!
+
+(5) For SMS.java,
+No indentation errors are found.
+
+[Codestyle Summary] You've got 2|5 totally
+
+
+Function realization of your code checking begin......
+ 
+(1) Test q<ID> function with a valid ID:
+A total of 3 valid IDs are queried, among which 0 were(was) not found. And You've got 30|30 totally.
+
+
+(2) Test q<ID> function with an invalid ID:
+A total of 1 invalid ID is queried, among which 1 was succeed. And You've got 5|5 totally.
+
+
+(3) Test u<ID> function with a valid ID:
+A total of 2 valid IDs are unenrolled, among which 1 were(was) failed. And You've got 20|30 totally.
+
+
+(4) Test u<ID> function with an invalid ID:
+A total of 1 invalid ID is queried, among which 1 was succeed. And You've got 10|10 totally.
+
+
+(5) Test the command 'e':
+For the test of command 'e', You've got 5|5 totally.
+
+{"scores": {"Codestyle": 2, "Comment": 5, "Compile": 10, "Function": 70}}
+

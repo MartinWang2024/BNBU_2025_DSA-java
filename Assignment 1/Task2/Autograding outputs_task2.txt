@@ -1,0 +1,37 @@
+Comments checking begin......
+
+Total Comments: 0
+
+Chinese characters checking begin.....
+Chinese characters are not found in Stack.java.
+Chinese characters checking finished.
+
+[Comment Summary] You've got 0|5 totally
+
+CodeStyle checking begin......
+
+No indentation errors are found.
+
+[Codestyle Summary] You've got 5|5 totally
+
+Function realization of your code checking begin......
+
+
+(1)computePostfix() testing begin......
+
+(1.1)The first testcase to test computePostfix()......
+	The first testcase to test computePostfix()...... succeeded.
+
+(1.2)The second testcase to test computePostfix()......
+	The second testcase to test computePostfix()...... succeeded.
+
+(1.3)The third testcase to test computePostfix()......
+	The third testcase to test computePostfix()...... succeeded.
+
+(1.4)The fourth testcase to test computePostfix()......
+	The fourth testcase to test computePostfix()...... succeeded.
+
+(1.5)The fifth testcase to test computePostfix()......
+	The fifth testcase to test computePostfix()...... succeeded.
+
+For the test of computePostfix(), you've got 80|80 totally.

@@ -1,0 +1,186 @@
+/*Add some comments by yourself.*/
+public class List {
+
+    private Node head;
+
+    public List() {
+        this.head = null;
+    }
+
+    public boolean isEmpty() {
+        return this.head == null;
+    }
+
+    public Node insertNode(int index, double x) {
+        if (index < 0)
+            return null;
+        int currIndex = 1;
+        Node currNode = this.head;
+        while (currNode != null && index > currIndex) {
+            currNode = currNode.getNext();
+            currIndex++;
+        }
+        if (index > 0 && currNode == null)
+            return null;
+
+        Node newNode = new Node(x);
+        if (index == 0) {
+            newNode.setNext(this.head);
+            this.head = newNode;
+        } else {
+            newNode.setNext(currNode.getNext());
+            currNode.setNext(newNode);
+        }
+        return newNode;
+    }
+
+    public Node findNode(double x) {
+        for (Node currNode = head; currNode != null; currNode = currNode.getNext())
+            if (currNode.getData() == x)
+                return currNode;
+        return null;
+    }
+
+    public Node removeNode(double x) {
+        if (head == null)
+            return null;
+        Node currNode = head;
+        if (head.getData() == x) {
+            this.head = head.getNext();
+            return currNode;
+        }
+        for (; currNode.getNext() != null; currNode = currNode.getNext())
+            if (currNode.getNext().getData() == x) {
+                Node matchNode = currNode.getNext();
+                currNode.setNext(matchNode.getNext());
+                return matchNode;
+            }
+        return null;
+    }
+
+    public void displayList() {
+        Node currNode = head;
+        if (currNode != null) {
+            System.out.print(currNode.getData());
+            for (currNode = currNode.getNext(); currNode != null; currNode = currNode.getNext()) {
+                System.out.print(" -> " + currNode.getData());
+            }
+        }
+        System.out.println();
+    }
+
+    public void removeDuplicates() {
+        Node current = head;
+        Node prev = null;
+
+        while (current != null) {
+            boolean hasDuplicate = false;
+            Node nextDistinct = current.getNext();
+
+            while (nextDistinct != null && nextDistinct.getData() == current.getData()) {
+                hasDuplicate = true;
+                nextDistinct = nextDistinct.getNext(); // Find all duplicates
+            }
+
+            if (hasDuplicate) {
+                if (prev != null) {
+                    prev.setNext(nextDistinct); // Skip duplicates
+                } else {
+                    head = nextDistinct; // Update the head if the first node had duplicates
+                }
+            } else {
+                prev = current;
+            }
+            current = nextDistinct; // Move to the next distinct node
+        }
+    }
+
+    public void ReverseList() {
+        Node prev = null;
+        Node current = head;
+        Node next = null;
+
+        while (current != null) {
+            next = current.getNext();
+            current.setNext(prev);
+            prev = current;
+            current = next;
+        }
+        head = prev; // update head
+    }
+
+    public int removeNodes(double x) {
+        int count = 0;
+        Node current = head;
+        Node prev = null;
+
+        while (current != null) {
+            if (current.getData() == x) {
+                count++;
+                if (prev != null) { // if removed node is not head
+                    prev.setNext(current.getNext());
+                } else { // if removed node is head
+                    head = current.getNext();
+                }
+            } else {
+                prev = current;
+            }
+            current = current.getNext();
+        }
+
+        return count;
+    }
+
+    public static void main(String[] args) {
+        List myList = new List();
+
+        // Insert some values
+        myList.insertNode(0, 1);
+        myList.insertNode(1, 1);
+        myList.insertNode(2, 2);
+        myList.insertNode(3, 1);
+        myList.insertNode(4, 3);
+
+        System.out.println("Original List:");
+        myList.displayList();
+
+        // Test removeNodes method
+        double valueToRemove = 1;
+        int countRemoved = myList.removeNodes(valueToRemove);
+        System.out.println("Removed " + countRemoved + " occurrences of " + valueToRemove);
+        System.out.println("List after removing " + valueToRemove + ":");
+        myList.displayList();
+
+        // Test removeDuplicates method
+        System.out.println("List with duplicates:");
+        myList.insertNode(5, 2);
+        myList.insertNode(6, 2);
+        myList.insertNode(0, 1);
+        myList.insertNode(1, 1);
+        myList.insertNode(2, 2);
+        // myList.insertNode(3, 1);
+        myList.insertNode(5, 4);
+        myList.displayList();
+        System.out.println("Removing duplicates...");
+        myList.removeDuplicates();
+        System.out.println("List after removing duplicates:");
+        myList.displayList();
+
+        // Test ReverseList method
+        myList.ReverseList();
+        System.out.println("Reversed List:");
+        myList.displayList();
+
+        // Insert more values
+        myList.insertNode(0, 6);
+        myList.insertNode(2, 7);
+        myList.insertNode(5, 8);
+
+        System.out.println("Before Reversed:");
+        myList.displayList();
+        // Test ReverseList method again
+        myList.ReverseList();
+        System.out.println("Reversed List:");
+        myList.displayList();
+    }
+}

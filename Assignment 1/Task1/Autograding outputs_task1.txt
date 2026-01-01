@@ -1,0 +1,63 @@
+Comments checking begin......
+
+Total Comments: 8
+
+Single-line commented code:
+Line 118: if (prev != null) { // if removed node is not head
+Line 120: } else { // if removed node is head
+
+Chinese characters checking begin.....
+Chinese characters are not found in List.java.
+Chinese characters checking finished.
+
+[Comment Summary] You've got 1|5 totally
+
+CodeStyle checking begin......
+
+[WARNING] Lines with incorrect indentation:
+Line 132
+
+[Codestyle Summary] You've got 3|5 totally
+
+Function realization of your code checking begin......
+
+(1)removeNodes() testing begin......
+(1.1)The first testcase to test removeNodes()......
+	The first testcase to test removeNodes()......succeeded.
+
+(1.2) The second testcase to test removeNodes()......
+	The second testcase to test removeNodes()......succeeded.
+
+For the test of removeNodes(), you've got 20|20 totally.
+
+
+(2)reverseList() testing begin......
+
+(2.1) Test if the reverseList() method satisfied 'WITHOUT using extra space'
+	The reverseList() method satisfied 'WITHOUT using extra space'......succeeded.
+
+(2.2) Test if the reverseList() successfully reversed the List......
+	The test of reverseList()......succeeded.
+
+For the test of reverseList(), you've got 15|15 totally.
+
+
+(3)removeDuplicates() testing begin......
+
+(3.1) Test if the removeDuplicates() method satisfied 'NOT invoking removeNodes()'.
+	The removeDuplicates() method satisfied 'NOT invoking removeNodes()'......succeeded.
+
+(3.2) The first testcase to test removeDuplicates()......
+	The first testcase to test removeDuplicates()......succeeded.
+
+(3.3) The second testcase to test removeDuplicates()......
+	The second testcase to test removeDuplicates()......succeeded.
+
+(3.4) The third testcase to test removeDuplicates()......
+	The third testcase to test removeDuplicates()......succeeded.
+
+(3.5) The fourth testcase to test removeDuplicates()......
+	The fourth testcase to test removeDuplicates()......succeeded.
+
+For the test of removeDuplicates(), you've got 45|45 totally.
+{"scores": {"Codestyle": 3, "Comment": 1, "Compile": 10, "Function": 80}}

@@ -1,0 +1,87 @@
+/*Add some comments by yourself.*/
+public class CircularDeque {
+	private Integer[] values;
+	private int front, rear, counter;
+	
+	public CircularDeque(int size) {
+		values = new Integer[size];
+		front = 0;
+		rear = -1;
+		counter = 0;
+	}
+
+	public boolean isEmpty() {
+		return counter == 0;
+	}
+
+	public boolean isFull() {
+		return counter == values.length;
+	}
+
+	public Integer insertFront(int x) {
+		if(isFull())
+			return null;
+		front = (front - 1 + values.length) % values.length;
+		values[front] = Integer.valueOf(x);
+		counter++;
+		return values[front];
+	}
+
+	public Integer deleteFront() {
+		if(isEmpty())
+			return null;
+		int oldFront = front;
+		front = (front + 1) % values.length;
+		counter --;
+		return values[oldFront];
+	}
+
+
+	public Integer insertLast(int x) {
+		if(isFull())
+			return null;
+		rear = (rear + 1) % values.length;
+		values[rear] = Integer.valueOf(x);
+		counter ++;
+		return values[rear];
+	}
+
+	public Integer deleteLast() {
+		if(isEmpty())
+			return null;
+		int oldRear = rear;
+		rear = (rear - 1 + values.length) % values.length;
+		counter --;
+		return values[oldRear];
+	}
+
+	public void displayCircularDeque() {
+		if(isEmpty()) {
+			System.out.println("Empty circular deque!");
+			return;
+		}
+		System.out.print("front->");
+		for(int i = front; i < front + counter; i ++)
+			if(i != front + counter -1)
+				System.out.println("\t|\t " + String.format("%, .4f", values[i % values.length].doubleValue()) + "\t|");
+			else
+				System.out.println("\t|\t " + String.format("%, .4f", values[i % values.length].doubleValue()) + "\t|<-rear");
+	}
+	
+	public static void main(String[] args) {
+		CircularDeque circularDeque = new CircularDeque(3);
+		System.out.println(circularDeque.isEmpty());
+		circularDeque.insertLast(1);
+		circularDeque.insertLast(2);
+		circularDeque.insertFront(3);
+		circularDeque.displayCircularDeque();
+		circularDeque.insertFront(4);
+		System.out.println(circularDeque.isFull());
+		circularDeque.deleteLast();
+		circularDeque.displayCircularDeque();
+		circularDeque.insertFront(4);
+		circularDeque.displayCircularDeque();
+
+	}
+
+}

@@ -1,0 +1,34 @@
+Comments checking begin......
+
+Total Comments: 1
+
+Chinese characters checking begin.....
+Chinese characters are not found in CircularDeque.java.
+Chinese characters checking finished.
+
+[Comment Summary] You've got 1|5 totally
+
+CodeStyle checking begin......
+
+No indentation errors are found.
+
+[Codestyle Summary] You've got 5|5 totally
+
+Function realization of your code checking begin......
+
+(1) Start to test insertFront()......
+	Test insertFront()......Succeeded.
+
+
+(2) Start to test insertLast()......
+	Test insertLast()......Succeeded.
+
+
+(3) Start to test deleteFront()......
+	Test insertLast()......Succeeded.
+
+
+(4) Start to test deleteLast()......
+	Test deleteLast()......Succeeded.
+
+For the function test of CircularDeque, you've got 80|80 totally.
